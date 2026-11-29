@@ -81,12 +81,12 @@ Everything in `cordis.patch.yml` is switchable (all on by default):
 
 ```powershell
 # npm (recommended)
-dsh plugin --profile web add dsh-plugin-windows-guard
+dsh plugin --profile <your-profile> add dsh-plugin-windows-guard
 # or GitHub
-dsh plugin --profile web add github:Pasumao/dsh-plugin-windows-guard
+dsh plugin --profile <your-profile> add github:Pasumao/dsh-plugin-windows-guard
 ```
 
-Restart `dsh web` after installing for it to take effect. The package ships
+Restart dsh after installing for it to take effect (Desktop: restart the app). The package ships
 its own `cordis.patch.yml` mount line, applied automatically — no manual
 config edits needed; see the Configuration section for the switches.
 
@@ -100,7 +100,7 @@ npm install
 #   add to the profile's package.json dependencies
 #   "dsh-plugin-windows-guard": "link:<your-plugins-dir>/dsh-plugin-windows-guard"
 #   and add it to dsh.profile.bundles (or insert manually via cordis.patch.yml)
-# then pnpm install + restart dsh web
+# then pnpm install + restart dsh (Desktop: restart the app)
 ```
 
 ## What you'll see after installation
@@ -184,13 +184,13 @@ that work well together:
 
 | Plugin (npm) | GitHub | Description |
 |---|---|---|
-| [dsh-notify](https://www.npmjs.com/package/dsh-notify) | [GitHub](https://github.com/Pasumao/dsh-plugin-notify) | Native Windows notifications + system tray |
-| [dsh-plugin-choice-refresh](https://www.npmjs.com/package/dsh-plugin-choice-refresh) | [GitHub](https://github.com/Pasumao/dsh-plugin-choice-refresh) | Choice enhancements: regenerate / more options |
+| [dsh-notify](https://www.npmjs.com/package/dsh-notify) | [GitHub](https://github.com/Pasumao/dsh-plugin-notify) | Native Windows notifications |
 | [dsh-plugin-dev-kb](https://www.npmjs.com/package/dsh-plugin-dev-kb) | [GitHub](https://github.com/Pasumao/dsh-plugin-dev-kb) | Plugin development knowledge base (full official docs mirror + skills) |
 | [dsh-plugin-image-tools](https://www.npmjs.com/package/dsh-plugin-image-tools) | [GitHub](https://github.com/Pasumao/dsh-plugin-image-tools) | Image choice cards + inline reply images + blind-model image intake |
 | [dsh-plugin-table-zoom](https://www.npmjs.com/package/dsh-plugin-table-zoom) | [GitHub](https://github.com/Pasumao/dsh-plugin-table-zoom) | Floating viewer for long chat tables + one-click Markdown copy |
-| [dsh-plugin-workbench](https://www.npmjs.com/package/dsh-plugin-workbench) | [GitHub](https://github.com/Pasumao/dsh-plugin-workbench) | VS Code-style file explorer + editable preview |
 | [dsh-plugin-context-trim](https://www.npmjs.com/package/dsh-plugin-context-trim) | [GitHub repo](https://github.com/Pasumao/dsh-plugin-context-trim) | Per-session injection gate: trim skills / tools / prompt sections per session |
+| [dsh-plugin-future-session](https://www.npmjs.com/package/dsh-plugin-future-session) | [GitHub repo](https://github.com/Pasumao/dsh-plugin-future-session) | Real/future sessions: tool calls are executed by a future session inheriting the full context; the main context keeps only "one call + one conclusion" |
+| [dsh-plugin-agentos](https://www.npmjs.com/package/dsh-plugin-agentos) | [GitHub repo](https://github.com/Pasumao/dsh-plugin-agentos) | Agent OS scheduling gateway: concurrency / queues / retries / graceful shutdown + mixed-channel smart scheduling |
 
 > For the rest of the series see [Pasumao · dsh plugins](https://github.com/Pasumao) —
 > a ⭐ on GitHub is always appreciated.

@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.2.3] - 2026-11-28
+
+- 修复：`windows_encode_detect` / `windows_encode_fix` 补原始入参兜底——宿主对原始 JSON Schema 工具不校验入参（kb: site/reference/cookbook/adding-a-tool.md），缺 `path` 或非字符串此前以裸 TypeError 抛出；`dryRun` 归一化（字符串 `"false"` 不再被当 true）；
+- 元数据：移除未使用的 `peerDependencies["@deepseek-ai/cordis"]`（源码零 import，dsh 安装闸门不校验 cordis peer，留着只会在全新 profile 安装时打印 peer 警告）；
+- 文档：安装/重启措辞去 web 端遗留（`--profile web` / `重启 dsh web` → `--profile <你的 profile>` / 重启 dsh（Desktop：重启应用），对齐 dsh-notify 0.2.1）；英文版 dsh-notify 描述去掉已移除的「system tray」；windows-sys 技能正文清理已删除的 `D:\dsh\scripts\check-profile.mjs` 与「3080 = dsh web」过时引用。
+
 ## [0.2.2] - 2026-09-10
 
 - 修复：L3 重定向拦截对命令中部 `> file.json` 的漏放（锚点逻辑缺口），现覆盖任意位置的 `>` 重定向写结构化文件；
